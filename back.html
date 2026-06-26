@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Solicita auditorías de ciberseguridad, capacitación en concientización de seguridad, instalación de cámaras o servicios de control de acceso vehicular con Restless Minds.">
+    <meta name="author" content="Edgar Garcia Morado">
+    <title>Restless Minds | Servicios</title>
+    <link rel="icon" type="image/png" href="images/restless-minds-logo.png">
+    <link rel="apple-touch-icon" href="images/restless-minds-logo.png">
+    <link rel="stylesheet" href="styles/project.css">
+    <script src="scripts/project.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+    <header>
+        <div class="nav-wrapper">
+            <a class="brand" href="index.html" aria-label="Página de inicio de Restless Minds">
+                <!-- <span class="brand-mark">RM</span> -->
+                <span class="brand-mark logo-brand-mark">
+                    <img src="images/restless-minds-logo.png" alt="Logo de Restless Minds">
+                </span>
+                <span class="brand-text">Restless Minds</span>
+            </a>
+
+            <button id="menu-button" class="menu-button" type="button" aria-label="Abrir menú de navegación"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="primary-navigation" class="primary-navigation" aria-label="Navegación principal">
+                <a href="index.html">Inicio</a>
+                <a href="about.html">Nosotros</a>
+                <a href="services.html">Servicios</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="services-hero centered-header">
+            <p class="eyebrow">Protecting People, Businesses, and Communities.</p>
+            <h1>Servicios de seguridad para el mundo real.</h1>
+            <p>
+                Protege tu entorno digital y tus espacios físicos con revisiones prácticas de ciberseguridad,
+                soporte para cámaras inteligentes y soluciones de control de acceso.
+            </p>
+        </section>
+
+        <section class="services-section">
+            <div class="section-heading centered-heading">
+                <h2>Nuestros Servicios</h2>
+                <p>
+                    Cada servicio está diseñado para ofrecer recomendaciones claras, mejoras prácticas
+                    y un proceso de soporte profesional.
+                </p>
+            </div>
+
+            <div class="service-grid">
+                <article class="service-feature-card">
+                    <div class="service-icon">◎</div>
+                    <h3>Auditoría de Ciberseguridad</h3>
+                    <p>
+                        Revisión integral de seguridad de redes, dispositivos, Wi-Fi, routers, dispositivos
+                        inteligentes,
+                        contraseñas, cuentas y postura general de seguridad. Incluye recomendaciones prácticas para
+                        reducir
+                        riesgos y mejorar la protección digital.
+                    </p>
+                </article>
+
+                <article class="service-feature-card">
+                    <div class="service-icon">▣</div>
+                    <h3>Capacitación en Concientización de Seguridad</h3>
+                    <p>
+                        Talleres y presentaciones de ciberseguridad diseñados para pequeños negocios y equipos. Cubre
+                        técnicas
+                        comunes de ataque, phishing, seguridad de contraseñas, respuesta a incidentes y hábitos
+                        prácticos que
+                        ayudan a reducir riesgos cibernéticos cotidianos.
+                    </p>
+                </article>
+
+                <article class="service-feature-card">
+                    <div class="service-icon">◉</div>
+                    <h3>Instalación de Cámaras</h3>
+                    <p>
+                        Soporte para ubicación de cámaras de seguridad, planeación de instalación, visualización móvil,
+                        sistemas de grabación y configuración de monitoreo.
+                    </p>
+                </article>
+
+                <article class="service-feature-card">
+                    <div class="service-icon">◇</div>
+                    <h3>Control de Acceso Vehicular</h3>
+                    <p>
+                        Programación y soporte de compatibilidad para controles remotos de portones o garajes
+                        usados en comunidades privadas y pequeños negocios.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="process-section">
+            <div class="section-heading centered-heading">
+                <h2>Cómo Funciona</h2>
+            </div>
+
+            <div class="process-grid">
+                <article class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Envía tu Solicitud</h3>
+                    <p>Completa el formulario con los detalles de tu proyecto.</p>
+                </article>
+
+                <article class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Revisión del Alcance</h3>
+                    <p>
+                        Tu solicitud se revisa para comprender el alcance y el soporte necesario. Nos pondremos en
+                        contacto contigo
+                        en un plazo de 48 a 72 horas.
+                    </p>
+                </article>
+
+                <article class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>Planeación del Servicio</h3>
+                    <p>Una vez aceptada la propuesta, inicia el trabajo.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="request-section simple-request-section">
+            <div class="request-card">
+                <div class="request-heading">
+                    <h2>Solicitar un Servicio de Seguridad</h2>
+                    <p>
+                        Completa el formulario con los detalles de tu proyecto. Tu solicitud será revisada para definir
+                        el alcance y los siguientes pasos.
+                    </p>
+                </div>
+
+                <form id="service-form" class="service-form" method="get" action="services.html">
+                    <div class="form-grid">
+                        <div class="form-field">
+                            <label for="organization-name">Nombre de la Organización o Comunidad <span>*</span></label>
+                            <input type="text" id="organization-name" name="organization-name" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="contact-name">Nombre de Contacto <span>*</span></label>
+                            <input type="text" id="contact-name" name="contact-name" autocomplete="name" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="email">Correo Electrónico <span>*</span></label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="phone">Teléfono</label>
+                            <input type="tel" id="phone" name="phone" autocomplete="tel">
+                        </div>
+
+                        <div class="form-field full-width">
+                            <label for="service-type">Tipo de Servicio <span>*</span></label>
+                            <select id="service-type" name="service-type" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="cybersecurity">Auditoría de Ciberseguridad</option>
+                                <option value="training">Capacitación en Concientización de Seguridad</option>
+                                <option value="cameras">Instalación de Cámaras</option>
+                                <option value="gate">Control de Acceso Vehicular</option>
+                            </select>
+                        </div>
+
+                        <div class="form-field full-width">
+                            <label for="message">Descripción del Proyecto <span>*</span></label>
+                            <textarea id="message" name="message" rows="5"
+                                placeholder="Describe brevemente la propiedad, dispositivos, red, cámaras, sistema de acceso, necesidad de capacitación o preocupación de seguridad."
+                                required></textarea>
+                        </div>
+
+                        <div class="form-field full-width">
+                            <label for="budget">Presupuesto Estimado <span>*</span></label>
+                            <select id="budget" name="budget" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="basic">Básico</option>
+                                <option value="standard">Estándar</option>
+                                <option value="advanced">Avanzado</option>
+                                <option value="not-sure">Aún no estoy seguro</option>
+                            </select>
+                        </div>
+
+                        <label class="checkbox-label full-width">
+                            <input type="checkbox" id="authorization" name="authorization" required>
+                            Confirmo que estoy autorizado para solicitar soporte sobre esta propiedad, dispositivo, red
+                            o sistema.
+                        </label>
+                    </div>
+
+                    <button class="button primary-button form-button" type="submit">Enviar Solicitud</button>
+
+                    <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; <span id="current-year"></span> Restless Minds</p>
+        </div>
+    </footer>
+</body>
+
+</html>
